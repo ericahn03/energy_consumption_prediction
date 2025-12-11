@@ -1,0 +1,27 @@
+# Virtual env
+.venv/
+venv/
+env/
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+
+# Data (it'll be regenerated once you run the pipeline anyways)
+data/engineered_climate_energy.csv
+data/test_with_predictions.csv
+figures/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs / misc
+logs/
+*.log

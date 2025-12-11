@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+torch
+scikit-learn
+
+# that should be everything, if that isn't everything, just use the pip install for that package within the venv
